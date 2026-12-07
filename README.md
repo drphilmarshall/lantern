@@ -36,6 +36,7 @@ The code for this filter can be found on the [ANTARES DevKit GitLab](https://git
 * Shenming Fu, SLAC National Accelerator Laboratory
 * Zach Gillis, Stanford University: [fork](https://github.com/zachgillis/lantern)
 * Natascha Barac, Stanford University: [fork](https://github.com/natascha-b/lantern)
+* Dhruv Sharma, University of Illinois: [fork](https://github.com/DhruvSharmaUIUC/lantern)
 
 ## Using this Code
 Currently, the First Cut filter is built in [src/lantern/filters](src/lantern/filters).
